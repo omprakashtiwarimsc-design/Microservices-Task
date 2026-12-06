@@ -58,3 +58,15 @@ docker compose down
 - Port already in use: Stop any local Node processes running on ports 3000-3003 or run docker compose down before restarting.
 - /api/orders returns []: Expected on fresh startup because order-service uses in-memory storage; send a POST request to /api/orders first.
 - Gateway returns 500 error: Run docker ps and docker logs <service-name> to ensure all backend services are up on microservices-net.
+![Screenshot](<screenshots/Screenshot 2026-12-06 at 4.54.13 PM.png>)
+
+![Screenshot](<screenshots/Screenshot 2026-12-06 at 4.55.01 PM.png>)
+
+![Screenshot](<screenshots/Screenshot 2026-12-06 at 4.55.14 PM.png>)
+
+![Screenshot](<screenshots/Screenshot 2026-12-06 at 4.58.09 PM.png>)
+
+![Screenshot](<screenshots/Screenshot 2026-12-06 at 4.58.22 PM.png>)
+
+![Screenshot](<screenshots/Screenshot 2026-12-06 at 5.25.41 PM.png>)
+
