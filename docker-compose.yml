@@ -1,6 +1,6 @@
 services:
   user-service:
-    build: ./Microservices/user-service
+    build: ./user-service
     container_name: user-service
     ports:
       - "3000:3000"
@@ -8,7 +8,7 @@ services:
       - microservices-net
 
   product-service:
-    build: ./Microservices/product-service
+    build: ./product-service
     container_name: product-service
     ports:
       - "3001:3001"
@@ -16,7 +16,7 @@ services:
       - microservices-net
 
   order-service:
-    build: ./Microservices/order-service
+    build: ./order-service
     container_name: order-service
     ports:
       - "3002:3002"
@@ -24,7 +24,7 @@ services:
       - microservices-net
 
   gateway-service:
-    build: ./Microservices/gateway-service
+    build: ./gateway-service
     container_name: gateway-service
     ports:
       - "3003:3003"
